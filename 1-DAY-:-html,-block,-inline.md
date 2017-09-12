@@ -15,8 +15,8 @@
 | span </br>
 | 줄바꿈이 되지 않고 넓이 지정이 불가능하며 상하 margin 설정이 불가능하다. </br>
 
-** display : inline-block 두가지속성을 모두 갖는 style   
-** 강사님 서버 : http://192.168.0.112:8888/web1/meta.html </br></br>
+#  Inline-Block ( style display:inline-block; )   
+| 자동줄바꿈이 되지 않고 넓이 지정이 가능하다.     
 
 # Style
 | box-sizing: border-box - border까지 포함하여 Box size를 적용한다. </br>
