@@ -11,3 +11,6 @@ div { width:200px; background: gray;}
 `
 div { background: yellow !important; color:red;}
 `
+
+# mobile device spec
+http://mobiphonespec.com/cellphone-screen-resolution.php
