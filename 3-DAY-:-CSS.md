@@ -14,3 +14,7 @@ div { background: yellow !important; color:red;}
 
 # mobile device spec
 http://mobiphonespec.com/cellphone-screen-resolution.php
+
+# media query
+|<link href="stylesheet.css" media="screen and (min-width:1024px)" rel="stylesheet">
+| media 조건에 만족할 경우 stylesheet.css 파일을 적용하라.
