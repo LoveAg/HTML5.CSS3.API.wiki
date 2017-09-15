@@ -6,3 +6,16 @@
 | Key-Value hashMap 형태로 저장해야 한다.      
 | localStorage, sessionStorage 이용한다.     
 
+`
+if(ckbValue)
+{
+	window.localStorage.setItem("id", idValue);
+} else {
+	window.localStorage.removeItem("id");
+}
+
+....
+var itemValue = window.localStorage.getItem("id");
+var idObj = document.querySelector("form>input[name=id]");
+idObj.value = itemValue;
+`
