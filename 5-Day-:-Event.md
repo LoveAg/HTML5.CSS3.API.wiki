@@ -14,7 +14,7 @@ if(ckbValue)
 	window.localStorage.removeItem("id");
 }
 
-....
+....     
 var itemValue = window.localStorage.getItem("id");
 var idObj = document.querySelector("form>input[name=id]");
 idObj.value = itemValue;
